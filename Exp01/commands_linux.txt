@@ -1,0 +1,39 @@
+EXPERIMENT 1 - NETWORK CONFIGURATION AND PACKET ANALYSIS (UBUNTU)
+
+Show interfaces and IP addresses:
+    ip addr
+
+Show routes and default gateway:
+    ip route
+
+Show DNS resolver configuration:
+    resolvectl status
+
+Show listening TCP/UDP ports and processes:
+    sudo ss -tulnp
+
+Show network statistics:
+    ss -s
+
+DNS lookup:
+    nslookup google.com
+
+Connectivity test:
+    ping -c 4 google.com
+
+Trace route (install traceroute if required: sudo apt install traceroute):
+    traceroute google.com
+
+Capture ICMP packets (replace wlp* / enp* with your interface if needed):
+    sudo tcpdump -i any icmp
+
+Save ICMP packets to a capture file:
+    sudo tcpdump -i any icmp -w ping_capture.pcap
+
+Read saved capture:
+    tcpdump -r ping_capture.pcap
+
+Wireshark display filters:
+    icmp
+    icmpv6
+    dns

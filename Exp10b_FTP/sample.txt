@@ -1,0 +1,5 @@
+Welcome to Computer Networks Laboratory.
+
+This is an FTP file transfer experiment.
+
+File transfer is successful.
